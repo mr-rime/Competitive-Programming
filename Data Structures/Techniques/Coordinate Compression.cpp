@@ -1,3 +1,9 @@
+// Time Complexity:
+//    - compress(): O(n log n)
+//    - getId(): O(log n)
+
+// Space Complexity: O(n)
+
 struct CoordinateCompression {
     vector<ll> xs;
 
