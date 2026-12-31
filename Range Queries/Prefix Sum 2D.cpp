@@ -32,3 +32,9 @@ struct PrefixSum2D {
              + pref[x1][y1];
     }
 };
+
+
+// PrefixSum2D ps(n, m);
+// ps.build(a);
+
+// ll ans = ps.query(x1, y1, x2, y2);
